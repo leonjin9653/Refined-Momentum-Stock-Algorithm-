@@ -1,1 +1,6 @@
 price_cache/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.ipynb_checkpoints/
